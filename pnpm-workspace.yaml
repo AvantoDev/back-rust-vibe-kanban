@@ -5,3 +5,6 @@ onlyBuiltDependencies:
   - '@sentry/cli'
   - core-js
   - esbuild
+
+# ST-2864: only install package versions published at least 7 days ago (value in minutes, pnpm >= 10.16).
+minimumReleaseAge: 10080
